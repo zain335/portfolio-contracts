@@ -1,6 +1,0 @@
-- close programs using `solana program close <program-id> --bypass warning` to recover deployment sol
-- use `anchor keys list` to print current key being used (saved in target/deploy/)
-- use `anchor keys sync` to sync the program's `declare_id!` pubkey with the program's actual pubkey
-- use `solana program extend <PROGRAM_ID> <MORE_BYTES>` to allocated more bytes to existing program
-- change cluster in Anchor.toml before deploying/ testing
-- use `solana program close --buffers` to remove all buffers and get deployment sol
