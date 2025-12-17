@@ -1,0 +1,13 @@
+node_modules
+.env
+cache
+artifacts
+package-lock.json
+scripts/listNFT.ipynb
+.pnp.cjs
+.pnp.loader.mjs
+.yarn/
+*.log
+src/contracts/ERC20/Ambo_flatten.sol
+bin
+.vscode
